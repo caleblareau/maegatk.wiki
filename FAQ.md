@@ -9,4 +9,5 @@ We previously developed the [mgatk package](https://github.com/caleblareau/mgatk
 - bwa in the environment
 - bedtools in the environment
 - freebayes in the environment for indel calling
+- R and R packages data.table, Matrix, GenomicRanges, and SummarizedExperiment
 ```
